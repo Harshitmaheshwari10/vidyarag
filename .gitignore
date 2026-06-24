@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+venv/
+.venv/
+.streamlit/secrets.toml
+.pytest_cache/
+.coverage
+*.egg-info/
+dist/
+.DS_Store
+faiss_index/
